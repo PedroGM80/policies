@@ -1,7 +1,7 @@
 
 # Política de Privacidad de PoemBox
 
-**Última actualización:** 19 de junio de 2026
+**Última actualización:** 5 de diciembre de 2026
 
 PoemBox ("nosotros", "nuestro" o "la aplicación") se compromete a proteger tu privacidad. Esta aplicación está diseñada para funcionar principalmente de forma local y respetar la confidencialidad de tus creaciones literarias.
 
@@ -10,6 +10,8 @@ PoemBox ("nosotros", "nuestro" o "la aplicación") se compromete a proteger tu p
 - **Datos de Registro:** El nombre y el correo electrónico que introduces al registrarte se guardan únicamente en tu dispositivo (almacenamiento local). No se envían a ningún servidor nuestro. También puedes usar la app en modo invitado, sin proporcionar estos datos.
 - **Procesamiento en el dispositivo:** Las sugerencias de rima y el análisis métrico se realizan localmente. No se envían tus textos a servicios de terceros.
 - **Firebase Analytics y Crashlytics:** Usamos estos servicios de Google para recopilar datos de uso y registros de fallos (por ejemplo, eventos de la app, modelo de dispositivo, versión del sistema e identificadores asociados al dispositivo) con el fin de mejorar la estabilidad y el rendimiento. Estos datos no incluyen el contenido de tus poemas. Más información en la política de privacidad de Google: https://policies.google.com/privacy
+
+- **Publicidad (Google AdMob):** La versión gratuita muestra anuncios servidos por Google AdMob (un banner en la lista de poemas y, de vez en cuando, un anuncio a pantalla completa después de guardar). Google puede tratar el identificador de publicidad del dispositivo, la dirección IP y datos de uso de los anuncios para mostrarlos, medirlos y prevenir fraude. En el Espacio Económico Europeo y el Reino Unido se te pide consentimiento antes de mostrar anuncios personalizados y puedes cambiar tu elección. El contenido de tus poemas nunca se comparte con AdMob. Con PoemBox Pro no se muestran anuncios. Más información: https://policies.google.com/technologies/ads
 
 ### 2. Uso de la Información
 Utilizamos los datos recopilados únicamente para:
