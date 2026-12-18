@@ -10,6 +10,7 @@ Apps publicadas por TeckelSoft (Pedro Gallego Morales) en Google Play.
 | PoemBox | [poembox](poembox/) | [términos](poembox/terms/) |
 | RoadMate | [roadmate](roadmate/) | — |
 | Runa del Norte | [runadelnorte](runadelnorte/) | [términos](runadelnorte/terms/) |
+| Echar las Cartas | [echarlascartas](echarlascartas/) | [términos](echarlascartas/terms/) |
 | Tarot Gitano | [gypsytarot](gypsytarot/) | [términos](gypsytarot/terms/) |
 | TDTFlow | [tdtflow](tdtflow/) | [términos](tdtflow/terms/) |
 
